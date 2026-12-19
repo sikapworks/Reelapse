@@ -18,19 +18,24 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.reelapse.app.domain.openAccessibilitySettings
 
 @Composable
 @Preview(showBackground = true)
 fun ConfigScreen(
     modifier: Modifier = Modifier
 ) {
+    val context = LocalContext.current
+
     Column(
         modifier = modifier
             .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
             .padding(20.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween
@@ -96,7 +101,7 @@ fun ConfigScreen(
             }
         }
         Button(
-            onClick = { },
+            onClick = { openAccessibilitySettings(context) },
             modifier = Modifier
                 .fillMaxWidth(),
         ) {
