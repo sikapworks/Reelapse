@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Reelapse</string>
+
+    <string name="accessibility_service_description">
+    Reelapse detects short-form video interfaces to count Reels and Shorts.
+    </string>
+
 </resources>
+

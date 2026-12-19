@@ -40,7 +40,7 @@ fun ConfigScreen(
         var chromeEnabled by remember { mutableStateOf(false) }
 
         Column(
-            modifier = modifier
+            modifier = Modifier
                 .fillMaxWidth()
                 .background(MaterialTheme.colorScheme.background),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -61,7 +61,7 @@ fun ConfigScreen(
         }
 
         Column(
-            modifier = modifier
+            modifier = Modifier
                 .fillMaxWidth()
                 .background(MaterialTheme.colorScheme.background),
         ) {
@@ -95,19 +95,14 @@ fun ConfigScreen(
                 )
             }
         }
-
-        Column(
-            modifier = modifier
+        Button(
+            onClick = { },
+            modifier = Modifier
                 .fillMaxWidth(),
-            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Button(
-                onClick = { }
-            ) {
-                Text(
-                    text = "Start Tracking"
-                )
-            }
+            Text(
+                text = "Start Tracking"
+            )
         }
     }
 }
