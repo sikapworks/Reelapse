@@ -84,26 +84,22 @@ fun ConfigScreen(
                     appName = "Instagram",
                     description = "Track Reels",
                     enabled = instagramEnabled,
-                    onEnabledChange = { instagramEnabled = it }
-                )
+                    onEnabledChange = { instagramEnabled = it })
                 AppCards(
                     appName = "YouTube",
                     description = "Track Shorts",
                     enabled = youtubeEnabled,
-                    onEnabledChange = { youtubeEnabled = it }
-                )
+                    onEnabledChange = { youtubeEnabled = it })
                 AppCards(
                     appName = "Chrome",
                     description = "Track Instagram web",
                     enabled = chromeEnabled,
-                    onEnabledChange = { chromeEnabled = it }
-                )
+                    onEnabledChange = { chromeEnabled = it })
             }
         }
         Button(
             onClick = { openAccessibilitySettings(context) },
-            modifier = Modifier
-                .fillMaxWidth(),
+            modifier = Modifier.fillMaxWidth(),
         ) {
             Text(
                 text = "Start Tracking"
