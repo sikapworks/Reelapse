@@ -5,7 +5,9 @@ import android.util.Log
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 
-class ReelapseAccessibilityService : AccessibilityService() {
+class ReelapseAccessibilityService(
+    val state: ReelapseState
+) : AccessibilityService() {
     val TAG = "ReelapseService"
     private var lastInspectionTime = 0L
     private var lastOnShorts = false
@@ -53,8 +55,8 @@ class ReelapseAccessibilityService : AccessibilityService() {
     }
 
     private fun addShort() {
-        shortsCount++
-        Log.d(TAG, "SHORTS COUNT: $shortsCount")
+        ReelapseState.incrementCount()
+        Log.d(TAG, "SHORTS COUNT UPDATED")
     }
 
     private fun printNodeTree(
